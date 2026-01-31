@@ -305,14 +305,14 @@ export const grayMain = {
   lighter: 'hsl(220, 35%, 94%)',
   contrastText: '#fff',
 };
+const colorMap = {
+  default: grayMain,
+  purple,
+  orange,
+} as const;
+
 const getColor = (color: string) => {
-  if (color === 'default') {
-    return grayMain;
-  }
-  if (color === 'purple') {
-    return purple;
-  }
-  return orange;
+  return colorMap[color as keyof typeof colorMap] ?? colorMap.orange;
 };
 const getTheme = (mode: 'light' | 'dark', colorProp: string): ThemeOptions => {
   const color = getColor(colorProp);
