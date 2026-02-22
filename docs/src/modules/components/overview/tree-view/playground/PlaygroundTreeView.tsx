@@ -299,7 +299,7 @@ export const purple = {
 export const grayMain = {
   darker: 'hsl(220, 25%, 10%)',
   dark: 'hsl(220, 25%, 20%)',
-  main: 'hsl(220, 25%, 35%)',
+  main: 'hsl(220, 25%, 38%)',
   light: 'hsl(220, 25%, 80%)',
   lighter: 'hsl(220, 35%, 94%)',
   contrastText: '#fff',
