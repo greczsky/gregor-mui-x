@@ -18,13 +18,12 @@ export default function MainDemo() {
   const [color, setColor] = React.useState<string>('default');
   const [corner, setCorner] = React.useState<Corner>('medium');
   const [density, setDensity] = React.useState<Density>('medium');
-  const [showFolderIcon, setShowFolderIcon] = React.useState<boolean>(false);
-  const [showChildrenOutline, setShowChildrenOutline] = React.useState<boolean>(false);
-  const [showDisableButton, setShowDisableButton] = React.useState<boolean>(false);
-  const [showSecondaryLabel, setShowSecondaryLabel] = React.useState<boolean>(false);
-  const [isMultiSelectEnabled, setIsMultiSelectEnabled] = React.useState<boolean>(false);
-  const [isCheckboxSelectionEnabled, setIsCheckboxSelectionEnabled] =
-    React.useState<boolean>(false);
+  const [showFolderIcon, setShowFolderIcon] = React.useState(false);
+  const [showChildrenOutline, setShowChildrenOutline] = React.useState(false);
+  const [showDisableButton, setShowDisableButton] = React.useState(false);
+  const [showSecondaryLabel, setShowSecondaryLabel] = React.useState(false);
+  const [isMultiSelectEnabled, setIsMultiSelectEnabled] = React.useState(false);
+  const [isCheckboxSelectionEnabled, setIsCheckboxSelectionEnabled] = React.useState(false);
   const [selectionPropagation, setSelectionPropagation] =
     React.useState<TreeViewSelectionPropagation>({
       parents: false,
