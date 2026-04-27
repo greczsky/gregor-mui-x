@@ -23,6 +23,9 @@ const colors = {
   purple: 'hsl(239, 100%, 64%)',
   orange: 'hsl(20, 70%, 60%)',
 };
+const sectionTitleColor = 'hsl(220, 25%, 45%)';
+const switchLabelSx = { gap: 1, justifyContent: 'space-between' };
+const switchTypographyProps = { typography: { fontSize: '0.8rem' } };
 
 type ThemesConfigProps = {
   color: string;
@@ -84,7 +87,7 @@ export default function ThemesConfig({
       })}
     >
       <Stack spacing={1.5}>
-        <Typography fontSize="0.8rem" gutterBottom color="hsl(220, 25%, 45%)">
+        <Typography fontSize="0.8rem" gutterBottom color={sectionTitleColor}>
           Color
         </Typography>
         <ConfigToggleButtons
@@ -97,7 +100,7 @@ export default function ThemesConfig({
         />
       </Stack>
       <Stack spacing={1.5}>
-        <Typography fontSize="0.8rem" gutterBottom color="hsl(220, 25%, 45%)">
+        <Typography fontSize="0.8rem" gutterBottom color={sectionTitleColor}>
           Border radius
         </Typography>
         <ConfigToggleButtons
@@ -120,7 +123,7 @@ export default function ThemesConfig({
         />
       </Stack>
       <Stack spacing={1.5}>
-        <Typography fontSize="0.8rem" gutterBottom color="hsl(220, 25%, 45%)">
+        <Typography fontSize="0.8rem" gutterBottom color={sectionTitleColor}>
           Density
         </Typography>
         <ConfigToggleButtons
@@ -143,7 +146,7 @@ export default function ThemesConfig({
         />
       </Stack>
       <Stack spacing={1.5}>
-        <Typography gutterBottom fontSize="0.8rem" color="hsl(220, 25%, 45%)">
+        <Typography gutterBottom fontSize="0.8rem" color={sectionTitleColor}>
           Layout
         </Typography>
 
@@ -151,19 +154,19 @@ export default function ThemesConfig({
           control={<Switch checked={showChildrenOutline} onChange={handleToggleChildrenOutline} />}
           labelPlacement="start"
           label="Add children outline"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
         <FormControlLabel
           control={<Switch checked={showFolderIcon} onChange={handleToggleFolderIcon} />}
           labelPlacement="start"
           label="Mark folders with icon"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
       </Stack>
       <Stack spacing={1.5}>
-        <Typography gutterBottom fontSize="0.8rem" color="hsl(220, 25%, 45%)">
+        <Typography gutterBottom fontSize="0.8rem" color={sectionTitleColor}>
           Behavior
         </Typography>
 
@@ -171,20 +174,20 @@ export default function ThemesConfig({
           control={<Switch checked={showDisableButton} onChange={handleToggleDisableButton} />}
           labelPlacement="start"
           label="Show disable button"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
         <FormControlLabel
           control={<Switch checked={showSecondaryLabel} onChange={handleToggleSecondaryLabel} />}
           labelPlacement="start"
           label="Add secondary label"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
       </Stack>
 
       <Stack spacing={1.5}>
-        <Typography gutterBottom fontSize="0.8rem" color="hsl(220, 25%, 45%)">
+        <Typography gutterBottom fontSize="0.8rem" color={sectionTitleColor}>
           Selection behavior
         </Typography>
 
@@ -194,15 +197,15 @@ export default function ThemesConfig({
           }
           labelPlacement="start"
           label="Checkbox selection"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
         <FormControlLabel
           control={<Switch checked={isMultiSelectEnabled} onChange={handleToggleMultiSelect} />}
           labelPlacement="start"
           label="Multiple selection"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
         <FormControlLabel
           control={
@@ -219,8 +222,8 @@ export default function ThemesConfig({
           }
           labelPlacement="start"
           label="Auto select parents"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
         <FormControlLabel
           control={
@@ -237,8 +240,8 @@ export default function ThemesConfig({
           }
           labelPlacement="start"
           label="Auto select descendants"
-          sx={{ gap: 1, justifyContent: 'space-between' }}
-          slotProps={{ typography: { fontSize: '0.8rem' } }}
+          sx={switchLabelSx}
+          slotProps={switchTypographyProps}
         />
       </Stack>
     </Stack>
