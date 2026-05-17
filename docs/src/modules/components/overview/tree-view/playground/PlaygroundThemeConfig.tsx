@@ -93,9 +93,9 @@ export default function ThemesConfig({
         <ConfigToggleButtons
           selectedValue={color}
           handleValueSwitch={handleChangeColor}
-          values={Object.keys(colors).map((key) => ({
+          values={Object.entries(colors).map(([key, value]) => ({
             key,
-            icon: <ColorSwatch color={colors[key as keyof typeof colors]} />,
+            icon: <ColorSwatch color={value} />,
           }))}
         />
       </Stack>
