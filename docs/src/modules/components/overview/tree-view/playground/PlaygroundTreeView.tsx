@@ -97,7 +97,6 @@ const CustomTreeItemContent = styled(TreeItemContent)(({
     borderRadius = 1;
   }
   return {
-    // ...other styles
     paddingLeft: theme.spacing(0.5),
     borderRadius,
     color: theme.palette.grey[600],
@@ -366,7 +365,7 @@ const getTheme = (mode: 'light' | 'dark', colorProp: string): ThemeOptions => {
       },
       overline: { textTransform: 'none', fontWeight: 600 },
       body2: {
-        fonsWeight: 300,
+        fontWeight: 300,
         fontSize: '0.8rem',
       },
     },
